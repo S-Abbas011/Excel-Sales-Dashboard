@@ -38,4 +38,4 @@ This project focuses on analyzing sales performance using Microsoft Excel. An in
 To transform raw sales data into meaningful business insights using Excel and interactive dashboard visualizations.
 
 ## Dashboard Preview
-![Excel Sales Dashboard](Dashboard_Screenshot.png)
+![Excel Sales Dashboard](https://github.com/S-Abbas011/Excel-Sales-Dashboard/blob/main/Sales%20Dashboard.png)
